@@ -1,4 +1,4 @@
-## Hi there 👋
+Over time, I've built skills around product design, frontend, backend, and designing whole systems that are simple yet scalable, since I don't like overcomplicating things before I even start. I can also get everything deployed cleanly, scale it with HPA, handle complex horizontally-scaled systems, and help out with monitoring.
 
 <!--
 **rajnovix/rajnovix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
